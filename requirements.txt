@@ -1,0 +1,14 @@
+flask==3.0.0
+flask-cors==4.0.0
+flask-jwt-extended==4.6.0
+flask-limiter==3.5.0
+flask-mail==0.10.0
+google-generativeai==0.3.2
+pdf2image==1.16.3
+PyPDF2==3.0.1
+Pillow==9.5.0
+python-dotenv==1.0.0
+pymongo==4.6.1
+flask-pymongo==2.3.0
+bcrypt==4.1.2
+gunicorn==21.2.0
